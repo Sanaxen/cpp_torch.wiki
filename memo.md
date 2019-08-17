@@ -1,1 +1,1 @@
-![](./images/image03.png)
+![](https://github.com/Sanaxen/cpp_torch/blob/master/images/image03.png)
